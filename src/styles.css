@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: HelveticaBold;
+    src: url("../assets/fonts/HelveticaNeueBold.otf");
+}
+
+@font-face {
+    font-family: HelveticaRegular;
+    src: url("../assets/fonts/HelveticaNeueRoman.otf");
+}
+
