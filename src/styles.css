@@ -1,12 +1,25 @@
 @import "tailwindcss";
 
+@theme {
+    --font-display: "HelveticaBold", "sans-serif";
+    --checkbox-fill: #415BE7;
+    --element-border: #DBDDE3;
+}
+
+
 @font-face {
     font-family: HelveticaBold;
     src: url("../assets/fonts/HelveticaNeueBold.otf");
 }
 
+
 @font-face {
     font-family: HelveticaRegular;
     src: url("../assets/fonts/HelveticaNeueRoman.otf");
 }
+
+.input_field {
+    @apply h-51 bg-white border bg-element-border;
+}
+
 

@@ -2,34 +2,95 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-  <link href="/src/styles.css" type="text/css" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link href="/src/styles.css" type="text/css" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
     <title>Title</title>
 </head>
 <body>
 
-<header>
-  <h1 class="bg-white text-blue-500">FURNUITURE</h1>
-<div class="process">
-  <div class="step">
-    <div class="bullet">
-      <div class="checkbox">
-        <img src="/assets/images/check.svg" alt="" class="checkbox_icon">
-      </div>
-      <div class="step_index">1</div>
-      <div class="line"></div>
-      <div class="checkbox">
-        <img src="/assets/images/check.svg" alt="check" class="checkbox_icon">
-      </div>
-      <div class="step_index">2</div>
-      <div class="line"></div>
-      <div class="checkbox">
-        <img src="/assets/images/check.svg" alt="" class="checkbox_icon">
-      </div>
-      <div class="step_index">3</div>
-    </div>
-  </div>
-</div>
+<header class="flex flex-row justify-between px-20 py-5">
+    <h1 class="bg-white text-blue-500 text-4xl font-(family-name:HelveticaBold)">FURNUITURE</h1>
+    <div class="process flex flex-row">
+            <div class="Step">
+                <div class="size-8 rounded-full bg-checkbox-fill/6 border-1 border-gray-200">
+<!--                    <img src="/assets/images/check.svg" alt="" class="checkbox_icon">-->
+                    1
+                </div>
+              <div class="step_title">Cart</div>
+            </div>
+        </div>
+
 </header>
+
+<section class="checkout">
+    <form action="" class="shipping_information">
+        <label>Full_name
+            <input type="text" class="input_field" placeholder="Enter full name" id="full_name">
+        </label>
+        <label>Email address
+            <input type="text" name="email_address" id="email_address" placeholder="Enter email address">
+        </label>
+        <label>Phone number
+            <input type="text" name="phone_number" id="phone_number" placeholder="Enter phone number">
+        </label>
+        <label>Country
+            <input type="text" name="country" id="country" placeholder="Enter your country">
+        </label>
+        <label>City
+            <input type="text" name="city" id="city" placeholder="Enter city">
+        </label>
+        <label>State
+            <input type="text" name="state" id="state" placeholder="Enter state">
+        </label>
+        <label>ZIP code
+            <input type="text" name="ZIP_code" id="ZIP_code" placeholder="Enter ZIP code">
+        </label>
+    </form>
+
+</section>
+<section class="review_cart">
+    <div class="item_card">
+        <div class="item_image">
+            <img src="/assets/images/sofa.png" alt="sofa">
+        </div>
+        <div class="item_image">DuoComfort Sofa Premium</div>
+        <div class="item_quantity">1x</div>
+        <div class="item_price">$20.00</div>
+    </div>
+    <div class="item_card">
+        <div class="item_image">
+            <img src="/assets/images/table.png" alt="table">
+        </div>
+        <div class="item_image">IronOne Desk</div>
+        <div class="item_quantity">1x</div>
+        <div class="item_price">$25.00</div>
+    </div>
+    <div class="total">
+        <div class="subtotal">
+            <div class="subtotal_title">Subtotal</div>
+            <div class="subtotal_number">$45.00</div>
+        </div>
+        <div class="shipping">
+            <div class="shipping_title">Shipping</div>
+            <div class="shipping_number">$5.00</div>
+        </div>
+        <div class="discount">
+            <div class="shipping_title">Discount</div>
+            <div class="shipping_number">$5.00</div>
+        </div>
+        <div class="total">
+            <div class="total_title">Total</div>
+            <div class="total number">$40.00</div>
+        </div>
+    </div>
+    <button class="pay">Pay Now</button>
+</section>
+<footer>
+    <div class="copyright">© 2025 Furniture, Inc. All Rights Reserved</div>
+</footer>
+
 
 <script type="module" src="scripts.js"></script>
 
