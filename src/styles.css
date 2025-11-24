@@ -1,9 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-    --font-display: "HelveticaBold", "sans-serif";
+    --font-header: "HelveticaBold", "sans-serif";
+    --font-title: "HelveticaMedium","sans-serif";
+    --font-regular: "HelveticaRegular","sans-serif";
     --checkbox-fill: #415BE7;
     --element-border: #DBDDE3;
+    --placeholder: #818EA1;
+    --main-fill: #F9F9FB;
+    --quantity-text: #737373;
 }
 
 
@@ -17,9 +22,65 @@
     font-family: HelveticaRegular;
     src: url("../assets/fonts/HelveticaNeueRoman.otf");
 }
-
-.input_field {
-    @apply h-51 bg-white border bg-element-border;
+@font-face {
+    font-family: HelveticaMedium;
+    src: url("../assets/fonts/HelveticaNeue-Medium.otf");
 }
 
 
+.container {
+@apply max-w-7xl px-20 mx-0 my-auto box-border;
+}
+
+.input_field {
+    @apply h-12 bg-white border border-(--element-border) rounded-lg px-4 placeholder-(--placeholder);
+}
+
+.step_number {
+    @apply size-8 rounded-full bg-(--checkbox-fill) border-1 border-gray-200 flex justify-center align-middle;
+}
+
+.step {
+    @apply flex flex-row items-center
+}
+
+.line {
+    @apply w-12 h-0 border border-(--element-border)
+}
+
+.shipping_field {
+    @apply flex flex-col justify-items-start
+}
+
+.item_card {
+    @apply flex flex-row gap-2;
+}
+
+.order_details {
+    @apply flex flex-col justify-between
+}
+
+
+.total_string {
+    @apply flex justify-between
+}
+
+.label_unchecked {
+    @apply mb-2 after:content-['*'] after:text-red-600 after:ml-2 font-title text-base;
+}
+
+.label_checked {
+    @apply mb-2 font-title text-base;
+}
+
+.item_name {
+    @apply font-title text-base;
+}
+
+.item_price {
+    @apply font-header text-base;
+}
+
+.item_quantity {
+    @apply font-regular text-sm text-(--quantity-text);
+}
