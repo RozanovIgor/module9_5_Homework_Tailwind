@@ -9,6 +9,7 @@
     --placeholder: #818EA1;
     --main-fill: #F9F9FB;
     --quantity-text: #737373;
+    --pay-now-hover: #2F45B9;
 }
 
 
@@ -29,7 +30,7 @@
 
 
 .container {
-@apply max-w-7xl px-20 mx-0 my-auto box-border;
+@apply max-w-7xl xl:px-20 px-5 my-0 mx-auto box-border;
 }
 
 .input_field {
@@ -37,7 +38,11 @@
 }
 
 .step_number {
-    @apply size-8 rounded-full bg-(--checkbox-fill) border-1 border-gray-200 flex justify-center align-middle;
+    @apply size-8 rounded-full hover:bg-(--checkbox-fill) bg-(--checkbox-fill)/6 border-1 border-gray-200 flex justify-center;
+}
+
+.step_number_checked {
+    @apply size-8 rounded-full bg-(--checkbox-fill) flex justify-center;
 }
 
 .step {

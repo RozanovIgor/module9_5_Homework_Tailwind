@@ -39,6 +39,7 @@
     --placeholder: #818ea1;
     --main-fill: #f9f9fb;
     --quantity-text: #737373;
+    --pay-now-hover: #2f45b9;
   }
 }
 
@@ -315,8 +316,12 @@
     }
   }
 
-  .mx-0 {
-    margin-inline: calc(var(--spacing) * 0);
+  .mx-auto {
+    margin-inline: auto;
+  }
+
+  .my-0 {
+    margin-block: calc(var(--spacing) * 0);
   }
 
   .my-auto {
@@ -337,6 +342,10 @@
 
   .flex {
     display: flex;
+  }
+
+  .hidden {
+    display: none;
   }
 
   .table {
@@ -368,10 +377,6 @@
     width: calc(var(--spacing) * 12);
   }
 
-  .w-168 {
-    width: calc(var(--spacing) * 168);
-  }
-
   .w-full {
     width: 100%;
   }
@@ -380,8 +385,8 @@
     max-width: var(--container-7xl);
   }
 
-  .max-w-52 {
-    max-width: calc(var(--spacing) * 52);
+  .max-w-132 {
+    max-width: calc(var(--spacing) * 132);
   }
 
   .max-w-168 {
@@ -420,10 +425,6 @@
     gap: calc(var(--spacing) * 4);
   }
 
-  .gap-5 {
-    gap: calc(var(--spacing) * 5);
-  }
-
   .gap-6 {
     gap: calc(var(--spacing) * 6);
   }
@@ -457,6 +458,14 @@
     background-color: var(--checkbox-fill);
   }
 
+  .bg-\(--checkbox-fill\)\/6 {
+    background-color: #415be70f;
+
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--checkbox-fill) 6%, transparent);
+    }
+  }
+
   .bg-\(--main-fill\) {
     background-color: var(--main-fill);
   }
@@ -467,6 +476,10 @@
 
   .px-4 {
     padding-inline: calc(var(--spacing) * 4);
+  }
+
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
   }
 
   .px-20 {
@@ -514,6 +527,11 @@
     line-height: var(--tw-leading, var(--text-4xl--line-height));
   }
 
+  .text-base {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+  }
+
   .text-sm {
     font-size: var(--text-sm);
     line-height: var(--tw-leading, var(--text-sm--line-height));
@@ -522,6 +540,10 @@
   .text-xl {
     font-size: var(--text-xl);
     line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+
+  .text-\[14px\] {
+    font-size: 14px;
   }
 
   .text-\[32px\] {
@@ -539,6 +561,22 @@
 
   .text-white {
     color: var(--color-white);
+  }
+
+  .group-hover\:hidden {
+    &:is(:where(.group):hover *) {
+      @media (hover: hover) {
+        display: none;
+      }
+    }
+  }
+
+  .group-hover\:inline {
+    &:is(:where(.group):hover *) {
+      @media (hover: hover) {
+        display: inline;
+      }
+    }
   }
 
   .after\:ml-2 {
@@ -562,9 +600,55 @@
     }
   }
 
+  .hover\:bg-\(--checkbox-fill\) {
+    &:hover {
+      @media (hover: hover) {
+        background-color: var(--checkbox-fill);
+      }
+    }
+  }
+
+  .hover\:bg-\(--pay-now-hover\) {
+    &:hover {
+      @media (hover: hover) {
+        background-color: var(--pay-now-hover);
+      }
+    }
+  }
+
+  .sm\:max-w-52 {
+    @media (width >= 40rem) {
+      max-width: calc(var(--spacing) * 52);
+    }
+  }
+
+  .sm\:flex-row {
+    @media (width >= 40rem) {
+      flex-direction: row;
+    }
+  }
+
+  .sm\:gap-5 {
+    @media (width >= 40rem) {
+      gap: calc(var(--spacing) * 5);
+    }
+  }
+
+  .md\:w-full {
+    @media (width >= 48rem) {
+      width: 100%;
+    }
+  }
+
   .md\:flex-row {
     @media (width >= 48rem) {
       flex-direction: row;
+    }
+  }
+
+  .xl\:px-20 {
+    @media (width >= 80rem) {
+      padding-inline: calc(var(--spacing) * 20);
     }
   }
 }
@@ -585,11 +669,15 @@
 }
 
 .container {
-  margin-inline: calc(var(--spacing) * 0);
+  margin-inline: auto;
+  margin-block: calc(var(--spacing) * 0);
   box-sizing: border-box;
   max-width: var(--container-7xl);
-  padding-inline: calc(var(--spacing) * 20);
-  margin-block: auto;
+  padding-inline: calc(var(--spacing) * 5);
+
+  @media (width >= 80rem) {
+    padding-inline: calc(var(--spacing) * 20);
+  }
 }
 
 .input_field {
@@ -612,8 +700,26 @@
   border-style: var(--tw-border-style);
   border-width: 1px;
   border-color: var(--color-gray-200);
+  background-color: #415be70f;
+  border-radius: 3.40282e38px;
+  justify-content: center;
+  display: flex;
+
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--checkbox-fill) 6%, transparent);
+  }
+
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--checkbox-fill);
+    }
+  }
+}
+
+.step_number_checked {
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
   background-color: var(--checkbox-fill);
-  vertical-align: middle;
   border-radius: 3.40282e38px;
   justify-content: center;
   display: flex;

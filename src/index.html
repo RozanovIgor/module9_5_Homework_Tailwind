@@ -8,30 +8,46 @@
 
     <title>Title</title>
 </head>
-<body>
-
-<header class="flex flex-row justify-between px-20 py-5 align-middle container">
-    <h1 class="bg-white text-blue-500 text-4xl font-header">FURNUITURE</h1>
-    <div class="process flex flex-row items-center gap-2">
-        <div class="step">
-            <div class="step_number mr-2">1</div>
-            <div class="step_title">Cart</div>
+<body class="bg-(--main-fill)">
+<div class="bg-white">
+    <header class="flex sm:flex-row flex-col justify-between px-20 py-5 align-middle container bg-white">
+        <h1 class=" text-blue-500 text-4xl font-header">FURNUITURE</h1>
+        <div class="process flex flex-row items-center gap-2">
+            <div class="step">
+                <div class="step_number mr-2 group">
+                    <div class="group-hover:inline hidden text-white font-header text-[14px] my-auto">1</div>
+                    <svg class="my-auto group-hover:hidden" width="16" height="12" viewBox="0 0 16 12" fill="none"
+                         xmlns="http://www.w3.org/2000/svg">
+                        <path d="M14.3333 1L5.16667 10.1667L1 6" stroke="#415BE7" stroke-width="2"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="step_title">Cart</div>
+            </div>
+            <div class="line"></div>
+            <div class="step">
+                <div class="step_number mr-2 group">
+                    <div class="group-hover:inline hidden text-white font-header text-[14px] my-auto">2</div>
+                    <svg class="my-auto group-hover:hidden" width="16" height="12" viewBox="0 0 16 12" fill="none"
+                         xmlns="http://www.w3.org/2000/svg">
+                        <path d="M14.3333 1L5.16667 10.1667L1 6" stroke="#415BE7" stroke-width="2"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="step_title">Review</div>
+            </div>
+            <div class="line"></div>
+            <div class="step">
+                <div class="step_number_checked mr-2">
+                    <div class="text-white font-header text-[14px] my-auto">3</div>
+                </div>
+                <div class="step_title">Checkout</div>
+            </div>
         </div>
-        <div class="line"></div>
-        <div class="step">
-            <div class="step_number mr-2">2</div>
-            <div class="step_title">Review</div>
-        </div>
-        <div class="line"></div>
-        <div class="step">
-            <div class="step_number mr-2">3</div>
-            <div class="step_title">Checkout</div>
-        </div>
-    </div>
 
-</header>
-
-<div class="flex md:flex-row flex-col gap-20 container bg-(--main-fill)">
+    </header>
+</div>
+<div class="flex md:flex-row flex-col gap-20 container  justify-between">
     <section class="flex flex-col">
         <h2 class="pt-10 font-header text-[32px]">Checkout</h2>
         <h3 class="pt-7 font-header text-xl">Shipping Information</h3>
@@ -56,17 +72,17 @@
                 <input type="text" class="input_field" name="country" id="country" placeholder="Enter your country">
 
             </div>
-            <div class="flex flex-row justify-between">
-                <div class="shipping_field max-w-52">
+            <div class="flex sm:flex-row sm:gap-5 flex-col gap-6 justify-between">
+                <div class="shipping_field sm:max-w-52 w-full">
                     <label for="city" class="label_checked">City</label>
                     <input type="text" class="input_field" name="city" id="city" placeholder="Enter city">
                 </div>
-                <div class="shipping_field max-w-52">
+                <div class="shipping_field sm:max-w-52 w-full">
                     <label for="state" class="label_checked">State</label>
                     <input type="text" class="input_field" name="state" id="state" placeholder="Enter state">
 
                 </div>
-                <div class="shipping_field max-w-52">
+                <div class="shipping_field sm:max-w-52 w-full">
                     <label for="ZIP_code" class="label_checked">ZIP code</label>
                     <input type="text" class="input_field" name="ZIP_code" id="ZIP_code" placeholder="Enter ZIP code">
 
@@ -75,7 +91,7 @@
         </form>
 
     </section>
-    <section class="pt-25 w-full">
+    <section class="pt-25 max-w-132 md:w-full">
         <h3 class="font-header text-xl">Review your cart</h3>
         <div class="flex flex-col gap-6">
             <div class="item_card">
@@ -103,7 +119,7 @@
                 </div>
             </div>
         </div>
-        <div class="pt-20 flex flex-col gap-4">
+        <div class="pt-20 flex flex-col gap-4 ">
             <div class="total_string">
                 <div class="total_title">Subtotal</div>
                 <div class="total_number">$45.00</div>
@@ -121,7 +137,9 @@
                 <div class="total_number font-bold">$40.00</div>
             </div>
         </div>
-        <button class="w-full bg-(--checkbox-fill) text-white h-13 mt-10 rounded-lg">Pay Now</button>
+        <button class="w-full bg-(--checkbox-fill) hover:bg-(--pay-now-hover) text-white h-13 mt-10 rounded-lg font-header text-base">
+            Pay Now
+        </button>
     </section>
 </div>
 <footer class="bg-(--main-fill) flex justify-center h-22 container">

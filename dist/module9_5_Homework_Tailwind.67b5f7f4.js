@@ -207,11 +207,11 @@
       });
     }
   }
-})({"dj62D":[function(require,module,exports,__globalThis) {
+})({"2nZz1":[function(require,module,exports,__globalThis) {
 var global = arguments[3];
 var HMR_HOST = null;
 var HMR_PORT = null;
-var HMR_SERVER_PORT = 1234;
+var HMR_SERVER_PORT = 51845;
 var HMR_SECURE = false;
 var HMR_ENV_HASH = "439701173a9199ea";
 var HMR_USE_SSE = false;
@@ -715,6 +715,6 @@ function hmrAccept(bundle /*: ParcelRequire */ , id /*: string */ ) {
 
 },{}],"gWxbC":[function(require,module,exports,__globalThis) {
 
-},{}]},["dj62D","gWxbC"], "gWxbC", "parcelRequire2c26", {})
+},{}]},["2nZz1","gWxbC"], "gWxbC", "parcelRequire2c26", {})
 
 //# sourceMappingURL=module9_5_Homework_Tailwind.67b5f7f4.js.map
