@@ -373,6 +373,14 @@
     height: calc(var(--spacing) * 22);
   }
 
+  .h-full {
+    height: 100%;
+  }
+
+  .w-6 {
+    width: calc(var(--spacing) * 6);
+  }
+
   .w-12 {
     width: calc(var(--spacing) * 12);
   }
@@ -391,6 +399,22 @@
 
   .max-w-168 {
     max-width: calc(var(--spacing) * 168);
+  }
+
+  .min-w-0 {
+    min-width: calc(var(--spacing) * 0);
+  }
+
+  .flex-1 {
+    flex: 1;
+  }
+
+  .flex-2 {
+    flex: 2;
+  }
+
+  .flex-3 {
+    flex: 3;
   }
 
   .flex-col {
@@ -423,6 +447,10 @@
 
   .gap-4 {
     gap: calc(var(--spacing) * 4);
+  }
+
+  .gap-5 {
+    gap: calc(var(--spacing) * 5);
   }
 
   .gap-6 {
@@ -490,8 +518,16 @@
     padding-block: calc(var(--spacing) * 5);
   }
 
+  .py-9 {
+    padding-block: calc(var(--spacing) * 9);
+  }
+
   .pt-7 {
     padding-top: calc(var(--spacing) * 7);
+  }
+
+  .pt-9 {
+    padding-top: calc(var(--spacing) * 9);
   }
 
   .pt-10 {
@@ -504,6 +540,14 @@
 
   .pt-25 {
     padding-top: calc(var(--spacing) * 25);
+  }
+
+  .pr-10 {
+    padding-right: calc(var(--spacing) * 10);
+  }
+
+  .pb-16 {
+    padding-bottom: calc(var(--spacing) * 16);
   }
 
   .align-middle {
@@ -616,9 +660,21 @@
     }
   }
 
-  .sm\:max-w-52 {
+  .sm\:w-6 {
     @media (width >= 40rem) {
-      max-width: calc(var(--spacing) * 52);
+      width: calc(var(--spacing) * 6);
+    }
+  }
+
+  .sm\:min-w-10 {
+    @media (width >= 40rem) {
+      min-width: calc(var(--spacing) * 10);
+    }
+  }
+
+  .sm\:flex-1 {
+    @media (width >= 40rem) {
+      flex: 1;
     }
   }
 
@@ -634,6 +690,12 @@
     }
   }
 
+  .md\:w-12 {
+    @media (width >= 48rem) {
+      width: calc(var(--spacing) * 12);
+    }
+  }
+
   .md\:w-full {
     @media (width >= 48rem) {
       width: 100%;
@@ -643,6 +705,18 @@
   .md\:flex-row {
     @media (width >= 48rem) {
       flex-direction: row;
+    }
+  }
+
+  .md\:gap-20 {
+    @media (width >= 48rem) {
+      gap: calc(var(--spacing) * 20);
+    }
+  }
+
+  .xl\:gap-20 {
+    @media (width >= 80rem) {
+      gap: calc(var(--spacing) * 20);
     }
   }
 
@@ -737,12 +811,29 @@
   border-style: var(--tw-border-style);
   border-width: 1px;
   border-color: var(--element-border);
+
+  @media (width >= 40rem) {
+    width: calc(var(--spacing) * 6);
+  }
+
+  @media (width >= 48rem) {
+    width: calc(var(--spacing) * 12);
+  }
 }
 
 .shipping_field {
   flex-direction: column;
   justify-items: start;
   display: flex;
+}
+
+.shipping_field_small {
+  width: 100%;
+
+  @media (width >= 40rem) {
+    min-width: calc(var(--spacing) * 10);
+    flex: 1;
+  }
 }
 
 .item_card {

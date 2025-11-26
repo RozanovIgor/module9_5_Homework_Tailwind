@@ -11,7 +11,7 @@
 <body class="bg-(--main-fill)">
 <div class="bg-white">
     <header class="flex sm:flex-row flex-col justify-between px-20 py-5 align-middle container bg-white">
-        <h1 class=" text-blue-500 text-4xl font-header">FURNUITURE</h1>
+        <h1 class=" text-blue-500 text-4xl font-header pr-10">FURNUITURE</h1>
         <div class="process flex flex-row items-center gap-2">
             <div class="step">
                 <div class="step_number mr-2 group">
@@ -47,8 +47,8 @@
 
     </header>
 </div>
-<div class="flex md:flex-row flex-col gap-20 container  justify-between">
-    <section class="flex flex-col">
+<div class="flex md:flex-row flex-col xl:gap-20 gap-5 container justify-between pb-16">
+    <section class="flex flex-col flex-3 min-w-0">
         <h2 class="pt-10 font-header text-[32px]">Checkout</h2>
         <h3 class="pt-7 font-header text-xl">Shipping Information</h3>
         <form action="" class="max-w-168 pt-7 flex flex-col gap-6">
@@ -73,16 +73,16 @@
 
             </div>
             <div class="flex sm:flex-row sm:gap-5 flex-col gap-6 justify-between">
-                <div class="shipping_field sm:max-w-52 w-full">
+                <div class="shipping_field shipping_field_small">
                     <label for="city" class="label_checked">City</label>
                     <input type="text" class="input_field" name="city" id="city" placeholder="Enter city">
                 </div>
-                <div class="shipping_field sm:max-w-52 w-full">
+                <div class="shipping_field shipping_field_small">
                     <label for="state" class="label_checked">State</label>
                     <input type="text" class="input_field" name="state" id="state" placeholder="Enter state">
 
                 </div>
-                <div class="shipping_field sm:max-w-52 w-full">
+                <div class="shipping_field shipping_field_small">
                     <label for="ZIP_code" class="label_checked">ZIP code</label>
                     <input type="text" class="input_field" name="ZIP_code" id="ZIP_code" placeholder="Enter ZIP code">
 
@@ -91,7 +91,7 @@
         </form>
 
     </section>
-    <section class="pt-25 max-w-132 md:w-full">
+    <section class="pt-25 max-w-132 md:w-full flex-2">
         <h3 class="font-header text-xl">Review your cart</h3>
         <div class="flex flex-col gap-6">
             <div class="item_card">
@@ -142,8 +142,8 @@
         </button>
     </section>
 </div>
-<footer class="bg-(--main-fill) flex justify-center h-22 container">
-    <div class="my-auto">© 2025 Furniture, Inc. All Rights Reserved</div>
+<footer class="bg-white flex justify-center">
+    <div class="my-auto py-9">© 2025 Furniture, Inc. All Rights Reserved</div>
 </footer>
 
 

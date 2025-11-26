@@ -50,11 +50,15 @@
 }
 
 .line {
-    @apply w-12 h-0 border border-(--element-border)
+    @apply md:w-12 sm:w-6 w-12 h-0 border border-(--element-border)
 }
 
 .shipping_field {
     @apply flex flex-col justify-items-start
+}
+
+.shipping_field_small {
+    @apply sm:flex-1 sm:min-w-10 w-full
 }
 
 .item_card {
